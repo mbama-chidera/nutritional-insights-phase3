@@ -18,6 +18,14 @@ Successful versions are processed once and reused across requests and applicatio
 Python 3.12. Install `backend/requirements.txt`, then run `python -m unittest discover -s tests -v`. Required environment variables: `APP_STORAGE_CONNECTION`, `PUBLIC_API_URL`, `DASHBOARD_URL`, `GITHUB_CLIENT_ID`, `GITHUB_CLIENT_SECRET`. Do not commit secret values.
 
 ## Status
-Implementation in progress. Deployment, authentication integration, two-version demonstration, evidence and final report must be verified before submission. Do not treat this working version as final evidence.
+Live dashboard: https://calm-ground-081f68810.6.azurestaticapps.net
+
+Backend: https://diet-insights-phase3-8567601d.azurewebsites.net/api/health
+
+Authenticated insights: `/api/insights` (anonymous requests correctly return 401).
+
+Verified: ten unit tests; live email registration/login/profile/logout revocation; browser registration/name/filter/search/page/empty/logout checks; live GitHub authorization and return to signed-in dashboard. Two actual blob versions processed automatically, three repeated requests per version reused unchanged cache output, and restoration reused the original processing ID. See `docs/cache-verification.json`.
+
+Still in progress: required Edge screenshots and final report. Team presentation must be recorded by the team.
 
 Team: Mbama Chidera and Abel Fekadu. Record actual contributions accurately.

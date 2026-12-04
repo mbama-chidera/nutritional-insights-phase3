@@ -12,4 +12,4 @@
 - Prepare report at end. Team must record its own presentation.
 
 ## Status
-Started: copied reusable Phase 2 UI and analysis into isolated phase3 directory. Added pure cache and password helpers. No Phase 3 Azure deployment yet.
+Deployed: dedicated storage, event subscription, Python Function and Free Static Web App. GitHub OAuth configured with server-only credentials. Ten tests pass, live password/session flow passes, live GitHub sign-in passes, automated UI interactions pass, and the two-version event-driven cache demonstration passes. Required Edge evidence and final report remain outstanding.

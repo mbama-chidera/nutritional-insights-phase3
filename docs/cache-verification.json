@@ -1,0 +1,34 @@
+[
+  {
+    "dataset_version_number": 1,
+    "sha256": "0851fcea5d150bb14a97b4de9b493ebf4dcc927201341249d3ee9ac5ecf7f356",
+    "processing_id": "ab45a6bbe2154194beacacc5ef5562d3",
+    "processed_at": "2026-12-04T19:13:36.407813+00:00",
+    "recipes": 7806,
+    "cleaning_runs": 1,
+    "calculation_runs": 1,
+    "repeated_requests": 3,
+    "cache_blob_unchanged": true,
+    "execution_ms": [
+      383.09,
+      249.99,
+      431.84
+    ]
+  },
+  {
+    "dataset_version_number": 2,
+    "sha256": "199c9d62ee673e357807459d36cade52cd4879aaf2f17b7072f157264460eda3",
+    "processing_id": "608716ac29ce418ea188ae8d3da384f9",
+    "processed_at": "2026-12-04T19:13:44.274249+00:00",
+    "recipes": 7806,
+    "cleaning_runs": 1,
+    "calculation_runs": 1,
+    "repeated_requests": 3,
+    "cache_blob_unchanged": true,
+    "execution_ms": [
+      178.91,
+      208.78,
+      251.8
+    ]
+  }
+]

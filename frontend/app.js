@@ -99,7 +99,7 @@ function render(data) {
   $("dietCount").textContent=data.summary.diet_count;
   $("execution").textContent=`${fmt(data.metadata.execution_ms)} ms`;
   renderBar(data.charts.averages);renderPie(data.charts.distribution);renderHeatmap(data.charts.averages);renderScatter(data.charts.top_protein);renderRecipes(data);
-  $("sourceMetadata").textContent=`${data.metadata.source} · ${data.metadata.blob} · Updated ${new Date(data.metadata.generated_at).toLocaleString()} · ${fmt(data.metadata.download_bytes)} bytes downloaded`;
+  $("sourceMetadata").textContent=`${data.metadata.source} · ${data.metadata.blob} · Updated ${new Date(data.metadata.generated_at).toLocaleString()} · ${fmt(data.metadata.download_bytes)} raw dataset bytes read for this request`;
   $("cacheMetadata").textContent=`Cache hit: ${data.metadata.cache_hit ? "Yes" : "No"} · Dataset version: ${data.metadata.dataset_version.slice(0,12)} · Cleaning runs: ${data.metadata.cleaning_runs} · Calculation runs: ${data.metadata.calculation_runs}`;
   const description=`${fmt(data.summary.matching_recipes)} matching recipes. Nutrients in grams per complete recipe.`;
   ["barChart","pieChart","heatmap","scatterPlot"].forEach(id=>$(id).setAttribute("aria-label",`${$(id).getAttribute("aria-label").split('. ')[0]}. ${description}`));
