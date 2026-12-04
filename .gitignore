@@ -1,0 +1,8 @@
+.deps/
+__pycache__/
+*.pyc
+local.settings.json
+.env
+deploy.zip
+tmp/
+output/*.zip
