@@ -26,6 +26,8 @@ Authenticated insights: `/api/insights` (anonymous requests correctly return 401
 
 Verified: ten unit tests; live email registration/login/profile/logout revocation; browser registration/name/filter/search/page/empty/logout checks; live GitHub authorization and return to signed-in dashboard. Two actual blob versions processed automatically, three repeated requests per version reused unchanged cache output, and restoration reused the original processing ID. See `docs/cache-verification.json`.
 
-Still in progress: required Edge screenshots and final report. Team presentation must be recorded by the team.
+Submission evidence is complete: fifteen unedited Edge screenshots in `evidence/`, with a rubric-organized report at `output/pdf/Phase-3-Submission-Report.pdf`. Run `scripts/build_report.py` to regenerate the report and submission ZIP. The original PNGs were also saved in Documents as screen-1.png through screen-15.png.
+
+Team presentation must still be recorded by the team. Follow `docs/presentation-guide.md`, including the actual two-version upload demonstration. Azure resources remain running pending owner review and a separate cleanup request.
 
 Team: Mbama Chidera and Abel Fekadu. Record actual contributions accurately.
